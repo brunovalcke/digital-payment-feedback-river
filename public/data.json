@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:09:02.982337+00:00",
+  "generated_at": "2026-12-18T12:49:04.114886+00:00",
   "records": [
     {
       "id": "f-001",
@@ -58,8 +58,8 @@
   ],
   "daily": {
     "period": "daily",
-    "from": "2026-12-17",
-    "to": "2026-12-17",
+    "from": "2026-12-18",
+    "to": "2026-12-18",
     "total": 0,
     "average_rating": 0,
     "rating_distribution": {
@@ -79,7 +79,7 @@
   "weekly": {
     "period": "weekly",
     "from": "2026-12-14",
-    "to": "2026-12-17",
+    "to": "2026-12-18",
     "total": 0,
     "average_rating": 0,
     "rating_distribution": {
