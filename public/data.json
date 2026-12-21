@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:20:49.655596+00:00",
+  "generated_at": "2026-12-21T15:27:15.408328+00:00",
   "records": [
     {
       "id": "f-001",
@@ -58,8 +58,8 @@
   ],
   "daily": {
     "period": "daily",
-    "from": "2026-12-20",
-    "to": "2026-12-20",
+    "from": "2026-12-21",
+    "to": "2026-12-21",
     "total": 0,
     "average_rating": 0,
     "rating_distribution": {
@@ -78,8 +78,8 @@
   },
   "weekly": {
     "period": "weekly",
-    "from": "2026-12-14",
-    "to": "2026-12-20",
+    "from": "2026-12-21",
+    "to": "2026-12-21",
     "total": 0,
     "average_rating": 0,
     "rating_distribution": {
